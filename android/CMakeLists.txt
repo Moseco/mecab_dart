@@ -7,20 +7,20 @@ add_library( mecab_dart
     SHARED
 
     # Provides a relative path to your source file(s).
-    ../ios/Classes/char_property.cpp 
-    ../ios/Classes/eval.cpp
-    ../ios/Classes/nbest_generator.cpp
-    ../ios/Classes/tokenizer.cpp
-    ../ios/Classes/connector.cpp
-    ../ios/Classes/iconv_utils.cpp
-    ../ios/Classes/param.cpp
-    ../ios/Classes/utils.cpp
-    ../ios/Classes/context_id.cpp
-    ../ios/Classes/libmecab.cpp
-    ../ios/Classes/string_buffer.cpp
-    ../ios/Classes/viterbi.cpp
-    ../ios/Classes/dictionary.cpp
-    ../ios/Classes/dart_ffi.cpp
-    ../ios/Classes/tagger.cpp
-    ../ios/Classes/writer.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/char_property.cpp 
+    ../ios/mecab_dart/Sources/mecab_dart/eval.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/nbest_generator.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/tokenizer.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/connector.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/iconv_utils.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/param.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/utils.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/context_id.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/libmecab.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/string_buffer.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/viterbi.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/dictionary.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/dart_ffi.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/tagger.cpp
+    ../ios/mecab_dart/Sources/mecab_dart/writer.cpp
 )
